@@ -4215,6 +4215,10 @@ MonoBehaviour:
     m_Key: SETTINGS_PANEL_GRAB_WITH_FIST_EXTRA
     m_Metadata:
       m_Items: []
+  - m_Id: 488480807775965386
+    m_Key: BRUSH_SOFTLOWLIGHTER
+    m_Metadata:
+      m_Items: []
   m_Metadata:
     m_Items: []
   m_KeyGenerator:

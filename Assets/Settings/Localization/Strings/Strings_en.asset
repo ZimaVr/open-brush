@@ -4397,6 +4397,10 @@ MonoBehaviour:
     m_Localized: "When off, pinch a highlighted object to grab it or pinch in empty space to paint."
     m_Metadata:
       m_Items: []
+  - m_Id: 488480807775965386
+    m_Localized: Soft Lowlighter
+    m_Metadata:
+      m_Items: []
   references:
     version: 2
     RefIds: []
